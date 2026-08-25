@@ -257,6 +257,7 @@ Branch protection on `main` requires all stages to pass before merging.
 | Name | Student ID |
 |---|---|
 | Mohamed Ehab | 232400520 |
+| Mohamed Atef | 232400048 |
 
 ## Acknowledgements
 
